@@ -7,7 +7,7 @@
       "product": "스피또1000",
       "round": 111,
       "shipRate": 96.0,
-      "first": 4,
+      "first": 2,
       "firstTotal": 11,
       "second": 25,
       "secondTotal": 55,
@@ -18,7 +18,7 @@
       "salesEnd": "2026-12-31",
       "claimEnd": "2027-12-31",
       "baseDate": "26-12-11",
-      "firstDate": "26-12-04",
+      "firstDate": "26-12-17",
       "secondDate": "",
       "image": "https://www.dhlottery.co.kr/img/board/content/202609/S1000_111_PC_Main_96dpi__20260921133529.png",
       "score": 97
@@ -852,7 +852,7 @@
       "score": 46
     }
   ],
-  "updated_at": "2026-12-12 09:24 KST",
-  "updated_at_iso": "2026-12-12T09:24:47+09:00",
+  "updated_at": "2026-12-17 23:14 KST",
+  "updated_at_iso": "2026-12-17T23:14:12+09:00",
   "total": 37
 }
