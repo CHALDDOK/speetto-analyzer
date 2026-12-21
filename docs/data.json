@@ -24,29 +24,6 @@
       "score": 82
     },
     {
-      "id": "SP1000-111",
-      "code": "SP1000",
-      "status": "판매중",
-      "product": "스피또1000",
-      "round": 111,
-      "shipRate": 100.0,
-      "first": 1,
-      "firstTotal": 11,
-      "second": 16,
-      "secondTotal": 55,
-      "third": 92638,
-      "thirdTotal": 302500,
-      "price": "1,000원",
-      "prize": "5억원",
-      "salesEnd": "2026-12-31",
-      "claimEnd": "2027-12-31",
-      "baseDate": "26-12-18",
-      "firstDate": "26-12-18",
-      "secondDate": "",
-      "image": "https://www.dhlottery.co.kr/img/board/content/202609/S1000_111_PC_Main_96dpi__20260921133529.png",
-      "score": 79
-    },
-    {
       "id": "SP1000-114",
       "code": "SP1000",
       "status": "판매중",
@@ -68,6 +45,29 @@
       "secondDate": "",
       "image": "https://www.dhlottery.co.kr/img/board/content/202612/S1000_114_PC_Main_96dpi__20261208133819.png",
       "score": 60
+    },
+    {
+      "id": "SP1000-111",
+      "code": "SP1000",
+      "status": "판매중",
+      "product": "스피또1000",
+      "round": 111,
+      "shipRate": 100.0,
+      "first": 0,
+      "firstTotal": 11,
+      "second": 16,
+      "secondTotal": 55,
+      "third": 92638,
+      "thirdTotal": 302500,
+      "price": "1,000원",
+      "prize": "5억원",
+      "salesEnd": "2026-12-31",
+      "claimEnd": "2027-12-31",
+      "baseDate": "26-12-18",
+      "firstDate": "26-12-21",
+      "secondDate": "",
+      "image": "https://www.dhlottery.co.kr/img/board/content/202609/S1000_111_PC_Main_96dpi__20260921133529.png",
+      "score": 59
     },
     {
       "id": "SP2000-70",
@@ -852,7 +852,7 @@
       "score": 46
     }
   ],
-  "updated_at": "2026-12-18 22:46 KST",
-  "updated_at_iso": "2026-12-18T22:46:48+09:00",
+  "updated_at": "2026-12-22 01:48 KST",
+  "updated_at_iso": "2026-12-22T01:48:05+09:00",
   "total": 37
 }
